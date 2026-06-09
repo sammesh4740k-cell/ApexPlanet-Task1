@@ -1,0 +1,186 @@
+/* ========================================
+   CSS Styles for Web Development Project
+   ======================================== */
+
+/* Reset default browser styles and set up base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styles with gradient background */
+body {
+    /* Modern gradient background from purple to blue */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main container styles */
+.container {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 800px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* Main heading styles */
+h1 {
+    color: #333;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Paragraph styles */
+.intro {
+    color: #555;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    padding: 0 10px;
+}
+
+/* Image container styles */
+.image-container {
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+}
+
+/* Image styles */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+/* Image hover effect */
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Link container styles */
+.link-container {
+    margin: 30px 0;
+}
+
+/* Link styles */
+.learn-link {
+    color: #667eea;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: 2px solid #667eea;
+    border-radius: 30px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+/* Link hover effect */
+.learn-link:hover {
+    background-color: #667eea;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* Button styles */
+.welcome-button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+    margin-top: 20px;
+}
+
+/* Button hover effect (enhanced by JavaScript) */
+.welcome-button:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.6);
+}
+
+/* Button active effect */
+.welcome-button:active {
+    transform: translateY(-2px) scale(1.02);
+}
+
+/* ========================================
+   Responsive Design for Mobile Devices
+   ======================================== */
+
+/* Styles for tablets and smaller screens */
+@media (max-width: 768px) {
+    .container {
+        padding: 30px 20px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .intro {
+        font-size: 1rem;
+    }
+    
+    .welcome-button {
+        padding: 12px 30px;
+        font-size: 1.1rem;
+    }
+}
+
+/* Styles for mobile phones */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        padding: 25px 15px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+        letter-spacing: 1px;
+    }
+    
+    .intro {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+    
+    .learn-link {
+        font-size: 1rem;
+        padding: 8px 15px;
+    }
+    
+    .welcome-button {
+        padding: 12px 25px;
+        font-size: 1rem;
+        width: 100%;
+    }
+}
